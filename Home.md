@@ -16,9 +16,9 @@ In progress...
 
 # Help
 
-- [FAQ](/FAQ-and-Troubleshooting)
-- [Screenshots](/screenshots)
-- [Reporting Issues](/Reporting-Issues)
+- [FAQ](https://github.com/accordproject/web-components/wiki/FAQ-and-Troubleshooting)
+- [Screenshots](wiki/screenshots)
+- [Reporting Issues](wiki/Reporting-Issues)
 
 
 # Resources

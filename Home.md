@@ -17,7 +17,7 @@ In progress...
 # Help
 
 - [FAQ](https://github.com/accordproject/web-components/wiki/FAQ-and-Troubleshooting)
-- [Reporting Issues](wiki/Reporting-Issues)
+- [Reporting Issues](https://github.com/accordproject/techdocs/blob/master/CONTRIBUTING.md#issue)
 
 
 # Resources

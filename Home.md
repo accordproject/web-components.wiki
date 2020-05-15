@@ -17,7 +17,6 @@ In progress...
 # Help
 
 - [FAQ](https://github.com/accordproject/web-components/wiki/FAQ-and-Troubleshooting)
-- [Screenshots](wiki/screenshots)
 - [Reporting Issues](wiki/Reporting-Issues)
 
 

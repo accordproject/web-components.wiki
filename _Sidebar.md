@@ -2,7 +2,7 @@
 
 ### [Help](https://github.com/accordproject/web-components/wiki/FAQ-and-Troubleshooting)
 
-* [FAQ & Troubleshooting](https://github.com/accordproject/web-components/wiki/FAQ-and-Troubleshooting)
+* [FAQ & Troubleshooting](https://github.com/accordproject/web-components/wiki/FAQ-&-Troubleshooting)
 * [Reporting Issues](https://github.com/accordproject/techdocs/blob/master/CONTRIBUTING.md#issue)
 * [Accord Project Slack](https://accord-project-slack-signup.herokuapp.com)
 

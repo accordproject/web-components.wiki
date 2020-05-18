@@ -1,6 +1,6 @@
 ### [Home](https://github.com/accordproject/web-components/wiki)
 
-### [Help](https://github.com/accordproject/web-components/wiki/FAQ-and-Troubleshooting)
+### [Help](https://github.com/accordproject/web-components/wiki/FAQ-&-Troubleshooting)
 
 * [FAQ & Troubleshooting](https://github.com/accordproject/web-components/wiki/FAQ-&-Troubleshooting)
 * [Reporting Issues](https://github.com/accordproject/techdocs/blob/master/CONTRIBUTING.md#issue)
